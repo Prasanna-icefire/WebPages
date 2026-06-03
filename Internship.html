@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone & Robotics Engineering Internship | Cybotz Tech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            blue: '#00D1FF',
+                            darkbg: '#0F172A',
+                            cardbg: '#1E293B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, .tech-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #FF6B00 0%, #00D1FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-brand-darkbg text-slate-100 antialiased selection:bg-brand-orange selection:text-white">
+
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden border-b border-slate-800 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-brand-darkbg to-brand-darkbg">
+        <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-blue/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10 py-20">
+            <div class="inline-flex items-center gap-2 bg-slate-800/80 border border-slate-700 px-4 py-2 rounded-full text-sm font-medium tracking-wide text-brand-blue mb-6">
+                <i data-lucide="cpu" class="w-4 h-4 text-brand-orange animate-pulse"></i> In collaboration with Clearskies
+            </div>
+            <h1 class="text-4xl md:text-7xl font-bold uppercase tracking-tight mb-4">
+                Drone & Robotics <br><span class="gradient-text">Engineering Internship</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 font-medium tracking-widest uppercase mb-8 tech-font">
+                Learn. Simulate. Build.
+            </p>
+            <div class="inline-block bg-brand-orange text-white font-bold text-lg px-8 py-3 rounded-md uppercase tracking-wider shadow-lg shadow-brand-orange/20 mb-12">
+                8-Week Hybrid Internship Program
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8 border-t border-slate-800/60 max-w-4xl mx-auto">
+                <div class="p-4 bg-slate-900/50 rounded-lg border border-slate-800"><p class="text-sm uppercase tracking-wider text-slate-400 font-semibold">Drones</p></div>
+                <div class="p-4 bg-slate-900/50 rounded-lg border border-slate-800"><p class="text-sm uppercase tracking-wider text-slate-400 font-semibold">Robotics</p></div>
+                <div class="p-4 bg-slate-900/50 rounded-lg border border-slate-800"><p class="text-sm uppercase tracking-wider text-slate-400 font-semibold">Autonomous Systems</p></div>
+                <div class="p-4 bg-slate-900/50 rounded-lg border border-slate-800"><p class="text-sm uppercase tracking-wider text-slate-400 font-semibold">Computer Vision</p></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-5">
+                <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight mb-4">Why This<br><span class="text-brand-orange">Internship?</span></h2>
+                <div class="w-20 h-1 bg-brand-blue rounded"></div>
+            </div>
+            <div class="md:col-span-7 space-y-6">
+                <div class="flex items-start gap-4 p-5 bg-slate-900/40 rounded-xl border border-slate-800">
+                    <i data-lucide="x-circle" class="w-6 h-6 text-red-500 shrink-0 mt-1"></i>
+                    <p class="text-lg text-slate-300">Most internships teach pure, unapplied theory.</p>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-slate-900/40 rounded-xl border border-slate-800">
+                    <i data-lucide="x-circle" class="w-6 h-6 text-red-500 shrink-0 mt-1"></i>
+                    <p class="text-lg text-slate-300">Most online courses teach rigid, follow-along tutorials.</p>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-slate-900/40 rounded-xl border border-slate-800">
+                    <i data-lucide="alert-triangle" class="w-6 h-6 text-yellow-500 shrink-0 mt-1"></i>
+                    <p class="text-lg text-slate-300 font-semibold">Most students graduate without building anything substantial.</p>
+                </div>
+                <div class="p-6 bg-gradient-to-r from-brand-orange/20 to-transparent rounded-xl border-l-4 border-brand-orange mt-8">
+                    <p class="text-xl font-bold text-white uppercase tracking-wide mb-2">This program is different.</p>
+                    <p class="text-slate-300">You'll master how modern autonomous systems are actually designed, simulated, built, tested, and deployed into the field.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-slate-900/30 border-y border-slate-800/60">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-brand-blue uppercase tracking-widest font-bold mb-2">Hands-On Execution</p>
+                <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight">What You Will <span class="text-brand-orange">Build</span></h2>
+                <p class="text-slate-400 mt-4 max-w-xl mx-auto">No plastic toys. You will work on robust, hobby-grade configurations and engineering frameworks.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="bg-brand-cardbg p-6 rounded-xl border border-slate-700/50 flex flex-col justify-between group hover:border-brand-orange transition-all duration-300">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-orange/10 rounded-lg flex items-center justify-center text-brand-orange mb-6 group-hover:bg-brand-orange group-hover:text-white transition-all">
+                            <i data-lucide="plane"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">FPV Drone</h3>
+                        <p class="text-sm text-slate-400">High-speed, dynamic acrobatic multirotors built from scratch.</p>
+                    </div>
+                </div>
+                <div class="bg-brand-cardbg p-6 rounded-xl border border-slate-700/50 flex flex-col justify-between group hover:border-brand-blue transition-all duration-300">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-all">
+                            <i data-lucide="dog"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">SpotMicro Quadruped</h3>
+                        <p class="text-sm text-slate-400">Four-legged bio-inspired biomimetic robotic platforms.</p>
+                    </div>
+                </div>
+                <div class="bg-brand-cardbg p-6 rounded-xl border border-slate-700/50 flex flex-col justify-between group hover:border-brand-orange transition-all duration-300">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-orange/10 rounded-lg flex items-center justify-center text-brand-orange mb-6 group-hover:bg-brand-orange group-hover:text-white transition-all">
+                            <i data-lucide="truck"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Autonomous Rover</h3>
+                        <p class="text-sm text-slate-400">Ground vehicular platforms driven completely by software.</p>
+                    </div>
+                </div>
+                <div class="bg-brand-cardbg p-6 rounded-xl border border-slate-700/50 flex flex-col justify-between group hover:border-brand-blue transition-all duration-300">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-all">
+                            <i data-lucide="bot"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Wall-E Robot</h3>
+                        <p class="text-sm text-slate-400">Custom 3D-printed tracked bot handling active vision.</p>
+                    </div>
+                </div>
+                <div class="bg-brand-cardbg p-6 rounded-xl border border-slate-700/50 flex flex-col justify-between group hover:border-brand-orange transition-all duration-300">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-orange/10 rounded-lg flex items-center justify-center text-brand-orange mb-6 group-hover:bg-brand-orange group-hover:text-white transition-all">
+                            <i data-lucide="navigation"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Autonomous Missions</h3>
+                        <p class="text-sm text-slate-400">Waypoints, tracking, and algorithmic mission deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight">Program <span class="text-brand-blue">Structure</span></h2>
+            <p class="text-slate-400 mt-2">A perfectly balanced hybrid approach over 8 weeks.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 relative">
+            <div class="bg-slate-900/60 p-8 rounded-2xl border border-brand-blue/30 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 bg-brand-blue/10 text-brand-blue font-bold tracking-widest text-xs uppercase px-4 py-2 rounded-bl-xl border-l border-b border-brand-blue/20">
+                    Weeks 1-4
+                </div>
+                <p class="text-brand-blue font-bold text-lg uppercase tracking-wider mb-2">Phase 1</p>
+                <h3 class="text-3xl font-bold mb-4">Learn & Simulate <span class="text-sm font-normal text-slate-400 block mt-1">(Remote)</span></h3>
+                <p class="text-slate-400 mb-6">Build the digital foundation. Code, test, and validate core behaviors within advanced simulation frameworks before touching real components.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Python</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Linux</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">ROS2</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Gazebo</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">DroneKit</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">MAVLink</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">ArduPilot SITL</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 p-8 rounded-2xl border border-brand-orange/30 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 bg-brand-orange/10 text-brand-orange font-bold tracking-widest text-xs uppercase px-4 py-2 rounded-bl-xl border-l border-b border-brand-orange/20">
+                    Weeks 5-8
+                </div>
+                <p class="text-brand-orange font-bold text-lg uppercase tracking-wider mb-2">Phase 2</p>
+                <h3 class="text-3xl font-bold mb-4">Build & Deploy <span class="text-sm font-normal text-slate-400 block mt-1">(On-Site)</span></h3>
+                <p class="text-slate-400 mb-6">Translate code into reality. Bring your simulations alive on actual industrial/hobby-grade components and conduct physical field operations.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Drone Assembly</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Flight Testing</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Robotics Integration</span>
+                    <span class="bg-slate-800 px-3 py-1 rounded text-xs font-mono text-slate-300">Autonomous Systems</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-slate-900/20 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight">Week-by-Week <span class="text-brand-orange">Curriculum</span></h2>
+            </div>
+
+            <div class="space-y-12">
+                <div class="border-l-2 border-brand-blue/30 pl-6 md:pl-8 space-y-8 relative">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 bg-brand-blue rounded-full ring-4 ring-brand-blue/20"></div>
+                    <h3 class="text-2xl font-bold uppercase text-brand-blue tracking-wide mb-6">Phase 1: Learn & Simulate</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-blue uppercase font-bold tracking-wider">Week 01</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Python for Robotics</h4>
+                            <p class="text-sm text-slate-400 mt-2">Mastering logic structures, matrix operations, and device bindings required for autonomy.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-blue uppercase font-bold tracking-wider">Week 02</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Linux, Git & Engineering Workflow</h4>
+                            <p class="text-sm text-slate-400 mt-2">Navigating the terminal, version control, and production development pipelines.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-blue uppercase font-bold tracking-wider">Week 03</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">ROS2 Fundamentals</h4>
+                            <p class="text-sm text-slate-400 mt-2">Setting up nodes, publishers, subscribers, and dealing with inter-process communications.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-blue uppercase font-bold tracking-wider">Week 04</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Gazebo, DroneKit & Autonomous Systems</h4>
+                            <p class="text-sm text-slate-400 mt-2">Creating virtual target models and constructing math-based autonomous flight pathways.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-brand-blue/5 border border-brand-blue/20 rounded-lg max-w-xl">
+                        <p class="text-sm"><span class="font-bold text-brand-blue uppercase tracking-wider text-xs block mb-1">Phase 1 Outcome:</span> Students design, instantiate, and validate their very first simulated robotic structures.</p>
+                    </div>
+                </div>
+
+                <div class="border-l-2 border-brand-orange/30 pl-6 md:pl-8 space-y-8 relative pt-8">
+                    <div class="absolute -left-[9px] top-8 w-4 h-4 bg-brand-orange rounded-full ring-4 ring-brand-orange/20"></div>
+                    <h3 class="text-2xl font-bold uppercase text-brand-orange tracking-wide mb-6">Phase 2: Build & Deploy</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-orange uppercase font-bold tracking-wider">Week 05</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Drone Engineering</h4>
+                            <p class="text-sm text-slate-400 mt-2">Soldering, component arrangement, ESC programming, and power distributions.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-orange uppercase font-bold tracking-wider">Week 06</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Flight Testing & Mission Planning</h4>
+                            <p class="text-sm text-slate-400 mt-2">PID tuning, radio linkages, fail-safe parameters, and line-of-sight test runs.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-orange uppercase font-bold tracking-wider">Week 07</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Robotics Integration</h4>
+                            <p class="text-sm text-slate-400 mt-2">Tying micro-controllers to physical actuation arrays, sensors, and kinematics motors.</p>
+                        </div>
+                        <div class="bg-brand-cardbg/40 p-5 rounded-xl border border-slate-800">
+                            <span class="text-xs font-mono text-brand-orange uppercase font-bold tracking-wider">Week 08</span>
+                            <h4 class="text-lg font-bold mt-1 text-white">Capstone Engineering Project</h4>
+                            <p class="text-sm text-slate-400 mt-2">Optimizing final deployment builds and packaging code architectures for operational testing.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-brand-orange/5 border border-brand-orange/20 rounded-lg max-w-xl">
+                        <p class="text-sm"><span class="font-bold text-brand-orange uppercase tracking-wider text-xs block mb-1">Phase 2 Outcome:</span> Students deploy logic sets on tangible hardware matrices and field test physical configurations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight">Specialized <span class="text-brand-blue">Project Tracks</span></h2>
+            <p class="text-slate-400 mt-2">Choose your arena of specialization.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/40 border border-slate-800 p-8 rounded-2xl relative group hover:border-slate-700 transition-all">
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <i data-lucide="navigation-2" class="text-brand-orange"></i> Drone Systems
+                </h3>
+                <ul class="space-y-4 text-slate-300">
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> FPV Drone Structural Build</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> Flight Controller Configuration</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> Autonomous Scripted Missions</li>
+                </ul>
+            </div>
+            <div class="bg-slate-900/40 border border-slate-800 p-8 rounded-2xl relative group hover:border-slate-700 transition-all">
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <i data-lucide="layers" class="text-brand-blue"></i> Robotics Systems
+                </h3>
+                <ul class="space-y-4 text-slate-300">
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> SpotMicro Kinematic Config</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> Wall-E Track Alignment</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-orange"></i> Active Sensor Integration</li>
+                </ul>
+            </div>
+            <div class="bg-slate-900/40 border border-slate-800 p-8 rounded-2xl relative group hover:border-slate-700 transition-all">
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <i data-lucide="eye" class="text-brand-orange"></i> Autonomous Vehicles
+                </h3>
+                <ul class="space-y-4 text-slate-300">
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> GPS Coordinate Navigation</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> Rover Drive System Configuration</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i> Real-Time Obstacle Detection</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-slate-900/40 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight">The <span class="gradient-text">Skill Stack</span></h2>
+                <p class="text-slate-400 mt-2">What you will confidently print on your resume.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-brand-blue uppercase tracking-wider flex items-center gap-2">
+                        <i data-lucide="terminal" class="w-5 h-5"></i> Software Stack
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">Python</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">ROS2</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">Gazebo Simulator</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">DroneKit</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">MAVLink Protocol</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span class="font-mono">Linux CLI / Git</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-brand-orange uppercase tracking-wider flex items-center gap-2">
+                        <i data-lucide="wrench" class="w-5 h-5"></i> Hardware Stack
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span>Drone Frame Assembly</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span>Applied Electronics & Soldering</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span>Sensor Integration (IMU/LiDAR/Depth)</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span>Field Flight Testing Protocols</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                        <div class="flex items-center justify-between p-3 bg-brand-darkbg rounded-lg border border-slate-800"><span>Autonomous Control Configurations</span> <i data-lucide="check" class="text-green-400 w-4 h-4"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="bg-gradient-to-br from-slate-900 to-brand-darkbg border border-slate-800 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-orange/5 rounded-full blur-2xl"></div>
+            
+            <div class="relative z-10">
+                <span class="bg-brand-orange/20 text-brand-orange font-mono font-bold text-xs uppercase tracking-widest px-3 py-1 rounded">The Ultimate Deliverable</span>
+                <h2 class="text-3xl md:text-5xl font-bold uppercase tracking-tight mt-4 mb-6">Capstone Project</h2>
+                <p class="text-lg text-slate-300 max-w-2xl mb-8">Every participant directly builds, programs, or commands components of a highly functional engineering deployment. No theoretical papers—you build verifiable implementations.</p>
+                
+                <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                    <div class="p-4 bg-brand-darkbg/80 rounded-xl border border-slate-800 flex items-center gap-3">
+                        <i data-lucide="car" class="text-brand-blue shrink-0"></i> <span class="text-sm font-semibold">Autonomous Rover</span>
+                    </div>
+                    <div class="p-4 bg-brand-darkbg/80 rounded-xl border border-slate-800 flex items-center gap-3">
+                        <i data-lucide="package-open" class="text-brand-blue shrink-0"></i> <span class="text-sm font-semibold">Payload Drop Systems</span>
+                    </div>
+                    <div class="p-4 bg-brand-darkbg/80 rounded-xl border border-slate-800 flex items-center gap-3">
+                        <i data-lucide="eye" class="text-brand-blue shrink-0"></i> <span class="text-sm font-semibold">Vision-Based Robots</span>
+                    </div>
+                    <div class="p-4 bg-brand-darkbg/80 rounded-xl border border-slate-800 flex items-center gap-3">
+                        <i data-lucide="map" class="text-brand-blue shrink-0"></i> <span class="text-sm font-semibold">Navigation Frameworks</span>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-slate-800/80">
+                    <p class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4">Your Professional Portfolio Proof:</p>
+                    <div class="grid sm:grid-cols-3 gap-6">
+                        <div class="flex items-center gap-3 text-slate-300"><i data-lucide="github" class="text-brand-orange"></i> Clean GitHub Repository</div>
+                        <div class="flex items-center gap-3 text-slate-300"><i data-lucide="file-text" class="text-brand-orange"></i> Technical System Documentation</div>
+                        <div class="flex items-center gap-3 text-slate-300"><i data-lucide="video" class="text-brand-orange"></i> Live Presentation & Demo Clips</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 px-6 border-t border-slate-800 bg-slate-950/80 text-center">
+        <div class="max-w-3xl mx-auto">
+            <span class="text-brand-blue font-mono font-bold tracking-widest text-xs uppercase block mb-3">Cybotz Core Mandate</span>
+            <h2 class="text-3xl md:text-4xl font-bold uppercase tracking-tight mb-6">Our Philosophy</h2>
+            <p class="text-xl text-slate-400 italic mb-12">"We don't train engineers to copy-paste template code blocks. We train them to build things that actually operate."</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto">
+                <div class="p-4 bg-brand-darkbg border border-slate-800 rounded-xl flex flex-col items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center font-bold">1</div>
+                    <span class="text-sm font-bold uppercase tracking-wide">Think</span>
+                </div>
+                <div class="p-4 bg-brand-darkbg border border-slate-800 rounded-xl flex flex-col items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center font-bold">2</div>
+                    <span class="text-sm font-bold uppercase tracking-wide">Build</span>
+                </div>
+                <div class="p-4 bg-brand-darkbg border border-slate-800 rounded-xl flex flex-col items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center font-bold">3</div>
+                    <span class="text-sm font-bold uppercase tracking-wide">Test</span>
+                </div>
+                <div class="p-4 bg-brand-darkbg border border-slate-800 rounded-xl flex flex-col items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center font-bold">4</div>
+                    <span class="text-sm font-bold uppercase tracking-wide">Debug & Iterate</span>
+                </div>
+            </div>
+            <p class="text-xs text-slate-600 mt-16">&copy; 2026 Cybotz Technology. All engineering designs reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
